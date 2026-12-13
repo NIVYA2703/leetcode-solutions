@@ -64,4 +64,8 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0089-gray-code) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
