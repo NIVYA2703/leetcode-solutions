@@ -52,4 +52,16 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0001-two-sum) |
+## Math
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0089-gray-code) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0089-gray-code) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
