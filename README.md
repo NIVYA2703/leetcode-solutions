@@ -48,6 +48,7 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0001-two-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,4 +69,12 @@ leetcode-solutions/
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
