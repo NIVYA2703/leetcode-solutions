@@ -48,6 +48,7 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0001-two-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Hash Table
 |  |
@@ -76,5 +77,14 @@ leetcode-solutions/
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
