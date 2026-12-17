@@ -51,6 +51,7 @@ leetcode-solutions/
 | [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -89,4 +90,8 @@ leetcode-solutions/
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
