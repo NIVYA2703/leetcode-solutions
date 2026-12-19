@@ -48,6 +48,7 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0001-two-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -73,6 +74,7 @@ leetcode-solutions/
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -104,4 +106,8 @@ leetcode-solutions/
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
