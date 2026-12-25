@@ -63,6 +63,7 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0089-gray-code) |
+| [0672-bulb-switcher-ii](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -71,6 +72,7 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0089-gray-code) |
+| [0672-bulb-switcher-ii](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## String
 |  |
 | ------- |
@@ -92,10 +94,12 @@ leetcode-solutions/
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
