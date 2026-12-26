@@ -54,11 +54,13 @@ leetcode-solutions/
 | [2104-sum-of-subarray-ranges](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0001-two-sum) |
+| [3842-toggle-light-bulbs](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -125,4 +127,12 @@ leetcode-solutions/
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
