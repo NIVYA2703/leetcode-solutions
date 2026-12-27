@@ -66,6 +66,7 @@ leetcode-solutions/
 | ------- |
 | [0089-gray-code](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0089-gray-code) |
 | [0672-bulb-switcher-ii](https://github.com/NIVYA2703/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -81,6 +82,7 @@ leetcode-solutions/
 | [1844-replace-all-digits-with-characters](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NIVYA2703/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/NIVYA2703/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3894-traffic-signal-color](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -135,4 +137,5 @@ leetcode-solutions/
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/NIVYA2703/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
